@@ -8,6 +8,7 @@ __pycache__/
 # Capturas de depuracion
 _debug/
 scratch/
+*.zip
 
 # Guion privado del video (no publicar)
 GUIA_VIDEO.md
