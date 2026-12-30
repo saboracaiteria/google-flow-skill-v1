@@ -61,6 +61,8 @@ O script baixa os MP3 para `outputs/narracoes/` **e** regrava `assets/js/criar_a
 
 Outros geradores disponíveis: `scripts/gen_tiktok_brasil.js`, `scripts/gen_tiktok_teste_20s.js`.
 
+> Para criar um vídeo **novo** (roteiro, vozes, cenas, renderer, checklist) leia **`COMO_CRIAR_NOVO_VIDEO.md`** — é o mapa técnico completo, escrito para pessoas e para modelos de IA.
+
 ---
 
 ## 5. Exportar o vídeo
@@ -98,6 +100,7 @@ assets/js/
 examples/                 roteiros JSON
 scripts/gen_tiktok_*.js   geradores de narração TTS
 SKILL.md / MEMORY.md      manual e decisões técnicas do projeto
+COMO_CRIAR_NOVO_VIDEO.md  guia técnico: roteiro, vozes, presets, renderer, checklist
 ```
 
 ---

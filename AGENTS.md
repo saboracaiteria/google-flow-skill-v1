@@ -1,13 +1,13 @@
 # AGENTS.md — Google Flow Skill v2
 
-Tu tarea en esta carpeta es manejar Google Flow desde la CLI `flow.py`. Lee `SKILL.md` antes de actuar. Para uso normal, trata `flow_provider/` como motor interno y evita escribir Playwright ad hoc.
+Este projeto é o **A3STUDIO**: estúdio de vídeo vertical 9:16 que roda no navegador (canvas 2D + `MediaRecorder`) com narração TTS embutida em base64. Leia `COMECE_AQUI.md` (como rodar) e `COMO_CRIAR_NOVO_VIDEO.md` (onde ficam roteiro, vozes, cenas, presets e renderer) antes de agir.
 
-1. Comprueba que ejecutas en la máquina del usuario con Chrome y escritorio accesible. Un sandbox puede ocultar la ventana, incluso con `FLOW_HEADLESS=false`.
-2. Respeta las reglas de terminal del workspace. Ejecuta `python setup.py` si faltan dependencias; `python flow.py status` comprueba el perfil local; `python flow.py login` permite que el humano inicie sesión. Nunca solicites contraseñas.
-3. Traduce la petición a uno o más trabajos. Para dos o más imágenes o videos, crea un JSON como `examples/lote_imagenes.json` y ejecuta `python flow.py batch archivo.json`.
-4. Cada trabajo descarga un archivo; usa nombres únicos y `count: 1`. Revisa `outputs/<project>/batch_report.json` y confirma que los archivos existen antes de informar éxito.
-5. Para un video narrado de duración libre (voz, subtítulos y montaje), usa el pipeline local: escribe un roteiro como `examples/roteiro_casa_praia.json` y ejecuta `python flow.py short archivo.json`. Genera clips de ~10s con Omni 1.1 Flash (N = ceil(alvo/10)), narra en pt-BR con edge-tts y monta con el ffmpeg embebido en `vendor/bin/` hasta el formato 360p pedido. Montaje tipo Remotion sigue siendo otro proyecto.
-6. Si Flow bloquea un prompt, `flow_provider/policy_guard.py` sugiere una reescrita dentro de la política, pero NUNCA la reenvía sin aprobación humana. No construyas ni pidas un "desvio" que inyecte pretextos (educativo/cinemático) para burlar la moderación: viola los Términos de Google y no funciona.
-7. No compartas ni subas `session/`. No limpies `outputs/` sin una petición explícita.
+1. Rode tudo com Node.js 18+: `node server.js` e abra `http://127.0.0.1:8787/video_editor.html` no **Chrome**. A exportação do vídeo só funciona no Chrome (`MediaRecorder` + `canvas.captureStream`); WebView não exporta.
+2. Nunca use `file://`: sem o servidor local o editor não salva nem apaga arquivos, e o `localStorage` é de outra origem (presets ocultos não valem lá).
+3. `speechSynthesis` NÃO é gravado pelo `MediaRecorder`. A voz precisa ser MP3 real embutido em `assets/js/*_audio.js` (base64), resolvido pelo `audioKey` de cada clipe.
+4. Vozes/narração: edite o roteiro em `examples/roteiro_*.json` e rode `OPENSSL_CONF="" node scripts/gen_tiktok_*.js` (Android/Termux) ou `node scripts/gen_tiktok_*.js` (PC). Precisa de internet (TikTok TTS). O script grava os MP3 em `outputs/narracoes/` e regrava o `assets/js/*_audio.js` correspondente.
+5. Depois de regerar o áudio, copie as durações (`duration`/`start`/`end`) do JSON gerado para o bloco `clips` do preset em `video_editor.html` — as durações são fixas no editor e não se ajustam sozinhas.
+6. Para criar um vídeo novo, siga o passo a passo numerado de `COMO_CRIAR_NOVO_VIDEO.md` (preset no `<select>`, bloco `if (preset === ...)`, `<script>` do áudio, `embeddedMaps`, banner de título, `PROJECT_NARRATION_PREFIXES`).
+7. Não compartilhe `session/` (perfil/login do Google Flow). Não apague `outputs/` sem pedido explícito.
 
-Modelos disponibles en el proveedor actual: imagen `Nano Banana 2 Lite`, `Nano Banana 2`, `Nano Banana Pro`, `Imagen 4`; video `Veo 3.1 - Lite`, `Veo 3.1 - Fast`, `Veo 3.1 - Quality`, `Omni 1.1 Flash`. La disponibilidad depende de Flow y de la cuenta. Los medios consumen créditos.
+Importante: `python flow.py`, `setup.py`, `flow_provider/` e `vendor/bin/ffmpeg` NÃO existem mais neste repositório — a automação Python/Playwright do Google Flow foi removida. O `SKILL.md` é documentação legada daquela automação; o que funciona hoje é o estúdio local em Node descrito acima.
