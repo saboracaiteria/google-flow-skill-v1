@@ -1,0 +1,197 @@
+{
+  "title": "Brasil em 20 Segundos — Teste",
+  "slug": "teste_20s",
+  "theme": "Teste Rápido 20s • Curiosidades do Brasil",
+  "format": "9:16",
+  "target_duration": 20.76,
+  "hook_rule": "zero_silence_start_and_cut_flash",
+  "style": "stylized_2d_animated_brazil",
+  "voice_provider": "tiktok_tts",
+  "characters": {
+    "narrador": {
+      "name": "Narrador",
+      "voice_role": "narrator",
+      "rate": 1,
+      "tiktok_voice": "br_005"
+    },
+    "lucas": {
+      "name": "Lucas",
+      "voice_role": "male_young",
+      "rate": 1,
+      "tiktok_voice": "br_003"
+    },
+    "ana": {
+      "name": "Ana",
+      "voice_role": "female_young",
+      "rate": 1,
+      "tiktok_voice": "br_001"
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "name": "Abertura • Hook 20s",
+      "duration": 4.21,
+      "environment": "brasil_bandeira",
+      "text_overlay": "BRASIL EM 20 SEGUNDOS",
+      "narration": "Em vinte segundos, você vai saber três curiosidades do Brasil!",
+      "dialogue": [
+        {
+          "speaker": "narrador",
+          "audioKey": "teste20_c1_narrador",
+          "audioFile": "outputs/narracoes/teste20_c1_narrador.mp3",
+          "text": "Em vinte segundos, você vai saber três curiosidades do Brasil!",
+          "start": 0,
+          "end": 3.86,
+          "rate": 1,
+          "bassGain": 0,
+          "midGain": 0,
+          "trebleGain": 0
+        }
+      ],
+      "subtitleCues": [
+        {
+          "start": 0,
+          "end": 4.21,
+          "text": "Em 20 segundos, 3 curiosidades do Brasil!"
+        }
+      ],
+      "audio_file": "outputs/narracoes/teste20_c1_narrador.mp3",
+      "sfx": "hook_impact",
+      "flow_prompt_image": "Vibrant vertical 9:16 stylized 3D illustration of a glowing Brazilian flag waving above golden clouds and sunlit tropical horizon, cinematic warm lighting, clean composition",
+      "flow_prompt_video": "Slow cinematic zoom in toward the waving Brazilian flag as golden sparkles drift across the bright sky, smooth motion, 9:16 vertical"
+    },
+    {
+      "id": 2,
+      "name": "Curiosidade 1 • Café",
+      "duration": 4.41,
+      "environment": "brasil_cafe",
+      "text_overlay": "MAIOR PRODUTOR DE CAFÉ",
+      "narration": "Você sabia que o Brasil é o maior produtor de café do mundo?",
+      "dialogue": [
+        {
+          "speaker": "ana",
+          "audioKey": "teste20_c2_ana",
+          "audioFile": "outputs/narracoes/teste20_c2_ana.mp3",
+          "text": "Você sabia que o Brasil é o maior produtor de café do mundo?",
+          "start": 0,
+          "end": 4.06,
+          "rate": 1,
+          "bassGain": 0,
+          "midGain": 0,
+          "trebleGain": 0
+        }
+      ],
+      "subtitleCues": [
+        {
+          "start": 0,
+          "end": 4.41,
+          "text": "O Brasil é o maior produtor de café do mundo!"
+        }
+      ],
+      "audio_file": "outputs/narracoes/teste20_c2_ana.mp3",
+      "sfx": "pop_warm",
+      "flow_prompt_image": "Vertical 9:16 warm morning scene on a cozy Brazilian porch, a friendly young cartoon girl beside a steaming cup of espresso coffee and golden pão de queijo cheese bread, sunlit golden hour",
+      "flow_prompt_video": "Gentle steam rises from the coffee cup while the friendly character smiles and gestures happily, warm morning light, 9:16 vertical"
+    },
+    {
+      "id": 3,
+      "name": "Curiosidade 2 • Amazônia",
+      "duration": 4.53,
+      "environment": "brasil_praia_amazonia",
+      "text_overlay": "MAIOR FLORESTA TROPICAL",
+      "narration": "E aqui fica a maior floresta tropical do planeta, a Amazônia!",
+      "dialogue": [
+        {
+          "speaker": "lucas",
+          "audioKey": "teste20_c3_lucas",
+          "audioFile": "outputs/narracoes/teste20_c3_lucas.mp3",
+          "text": "E aqui fica a maior floresta tropical do planeta, a Amazônia!",
+          "start": 0,
+          "end": 4.18,
+          "rate": 1,
+          "bassGain": 0,
+          "midGain": 0,
+          "trebleGain": 0
+        }
+      ],
+      "subtitleCues": [
+        {
+          "start": 0,
+          "end": 4.53,
+          "text": "A maior floresta tropical do planeta: a Amazônia!"
+        }
+      ],
+      "audio_file": "outputs/narracoes/teste20_c3_lucas.mp3",
+      "sfx": "wave_kick",
+      "flow_prompt_image": "Vertical 9:16 vivid stylized 3D diorama of the lush green Amazon rainforest canopy meeting sunny Brazilian beach waves, palm trees, bright blue sky, golden sand",
+      "flow_prompt_video": "Ocean waves roll softly while palm leaves sway and sun rays filter through the rainforest canopy, smooth camera pan, 9:16 vertical"
+    },
+    {
+      "id": 4,
+      "name": "Curiosidade 3 • Línguas Indígenas",
+      "duration": 4.21,
+      "environment": "brasil_festa",
+      "text_overlay": "200+ LÍNGUAS INDÍGENAS",
+      "narration": "O país também tem mais de duzentas línguas indígenas vivas!",
+      "dialogue": [
+        {
+          "speaker": "ana",
+          "audioKey": "teste20_c4_ana",
+          "audioFile": "outputs/narracoes/teste20_c4_ana.mp3",
+          "text": "O país também tem mais de duzentas línguas indígenas vivas!",
+          "start": 0,
+          "end": 3.86,
+          "rate": 1,
+          "bassGain": 0,
+          "midGain": 0,
+          "trebleGain": 0
+        }
+      ],
+      "subtitleCues": [
+        {
+          "start": 0,
+          "end": 4.21,
+          "text": "Mais de 200 línguas indígenas vivas no Brasil!"
+        }
+      ],
+      "audio_file": "outputs/narracoes/teste20_c4_ana.mp3",
+      "sfx": "confetti_chime",
+      "flow_prompt_image": "Vertical 9:16 joyful Brazilian cultural celebration filled with green yellow and blue confetti, floating musical notes, colorful lights, smiling young character under a sunset sky",
+      "flow_prompt_video": "Confetti bursts gently in slow motion as colorful lights glow and the character waves happily to the rhythm, festive energy, 9:16 vertical"
+    },
+    {
+      "id": 5,
+      "name": "Fechamento & CTA",
+      "duration": 3.4,
+      "environment": "brasil_cta",
+      "text_overlay": "COMENTA O SEU ESTADO!",
+      "narration": "Curtiu? Comenta e segue a gente!",
+      "dialogue": [
+        {
+          "speaker": "lucas",
+          "audioKey": "teste20_c5_lucas",
+          "audioFile": "outputs/narracoes/teste20_c5_lucas.mp3",
+          "text": "Curtiu? Comenta e segue a gente!",
+          "start": 0,
+          "end": 3.05,
+          "rate": 1,
+          "bassGain": 0,
+          "midGain": 0,
+          "trebleGain": 0
+        }
+      ],
+      "subtitleCues": [
+        {
+          "start": 0,
+          "end": 3.4,
+          "text": "Curtiu? Comenta e segue a gente!"
+        }
+      ],
+      "audio_file": "outputs/narracoes/teste20_c5_lucas.mp3",
+      "sfx": "snap_chime",
+      "flow_prompt_image": "Vertical 9:16 clean closing graphic inspired by Brazil colors green yellow blue, stylized waving ribbon banner, glowing check badge, modern creator short outro background",
+      "flow_prompt_video": "Smooth pulse glow on a clean Brazil-colored closing badge with floating golden particles drifting upward, vertical 9:16 outro"
+    }
+  ]
+}

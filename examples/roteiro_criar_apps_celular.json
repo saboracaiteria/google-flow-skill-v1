@@ -1,0 +1,186 @@
+{
+  "title": "Criação de Apps pelo Celular — 30s Voxel 3D",
+  "slug": "criar_apps_celular_30s_voxel",
+  "theme": "Voxel 3D • Criar Aplicativos pelo Celular (30s)",
+  "format": "9:16",
+  "target_duration": 33.07,
+  "hook_rule": "zero_silence_start_and_cut_flash",
+  "style": "stylized_voxel_3d",
+  "voice_provider": "tiktok_tts",
+  "characters": {
+    "narrador": {
+      "name": "Narrador",
+      "voice_role": "narrator",
+      "rate": 1.1,
+      "tiktok_voice": "br_001"
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "name": "Cena 1 • O Poder na Palma da Mão",
+      "duration": 6.61,
+      "environment": "espaco",
+      "text_overlay": "CRIAR APPS PELO CELULAR",
+      "narration": "Já imaginou criar aplicativos profissionais direto do seu celular, com gráficos em Voxel 3D?",
+      "dialogue": [
+        {
+          "speaker": "narrador",
+          "audioKey": "app30_c1_narrador",
+          "audioFile": "outputs/narracoes/app30_c1_narrador.mp3",
+          "text": "Já imaginou criar aplicativos profissionais direto do seu celular, com gráficos em Voxel 3D?",
+          "start": 0,
+          "end": 6.26,
+          "rate": 1,
+          "bassGain": 0,
+          "midGain": 0,
+          "trebleGain": 0
+        }
+      ],
+      "subtitleCues": [
+        {
+          "start": 0,
+          "end": 6.61,
+          "text": "Crie apps profissionais em Voxel 3D direto do celular!"
+        }
+      ],
+      "audio_file": "outputs/narracoes/app30_c1_narrador.mp3",
+      "sfx": "hook_impact",
+      "flow_prompt_image": "Vertical 9:16 charming voxel art 3D style, cute blocky smartphone surrounded by glowing floating voxel app icons in space, vibrant colors, cinematic voxel render",
+      "flow_prompt_video": "Voxel style blocky smartphone and floating cubes rotate smoothly in zero gravity, vibrant voxel art style, 9:16 vertical"
+    },
+    {
+      "id": 2,
+      "name": "Cena 2 • Adequado para Mobile",
+      "duration": 7.26,
+      "environment": "cidade",
+      "text_overlay": "SEM PRECISAR DE PC",
+      "narration": "Esqueça computadores pesados. Com ferramentas modernas, você programa e visualiza tudo em tempo real.",
+      "dialogue": [
+        {
+          "speaker": "narrador",
+          "audioKey": "app30_c2_narrador",
+          "audioFile": "outputs/narracoes/app30_c2_narrador.mp3",
+          "text": "Esqueça computadores pesados. Com ferramentas modernas, você programa e visualiza tudo em tempo real.",
+          "start": 0,
+          "end": 6.91,
+          "rate": 1,
+          "bassGain": 0,
+          "midGain": 0,
+          "trebleGain": 0
+        }
+      ],
+      "subtitleCues": [
+        {
+          "start": 0,
+          "end": 7.26,
+          "text": "Sem PC! Programe e visualize em tempo real no celular."
+        }
+      ],
+      "audio_file": "outputs/narracoes/app30_c2_narrador.mp3",
+      "sfx": "pop_warm",
+      "flow_prompt_image": "Vertical 9:16 vibrant voxel art 3D futuristic city made of colorful blocks at sunset, blocky skyscrapers, cute blocky characters, cinematic render",
+      "flow_prompt_video": "Smooth dynamic camera pan across colorful voxel city blocks and glowing lights, 9:16 vertical voxel animation"
+    },
+    {
+      "id": 3,
+      "name": "Cena 3 • Estética Voxel 3D",
+      "duration": 6.21,
+      "environment": "natureza",
+      "text_overlay": "ESTÉTICA VOXEL 3D",
+      "narration": "Dê vida às suas ideias com cenários blocados, cubos interativos e design futurista incrível.",
+      "dialogue": [
+        {
+          "speaker": "narrador",
+          "audioKey": "app30_c3_narrador",
+          "audioFile": "outputs/narracoes/app30_c3_narrador.mp3",
+          "text": "Dê vida às suas ideias com cenários blocados, cubos interativos e design futurista incrível.",
+          "start": 0,
+          "end": 5.86,
+          "rate": 1,
+          "bassGain": 0,
+          "midGain": 0,
+          "trebleGain": 0
+        }
+      ],
+      "subtitleCues": [
+        {
+          "start": 0,
+          "end": 6.21,
+          "text": "Dê vida às ideias com cenários blocados e cubos interativos!"
+        }
+      ],
+      "audio_file": "outputs/narracoes/app30_c3_narrador.mp3",
+      "sfx": "whoosh",
+      "flow_prompt_image": "Vertical 9:16 charming voxel 3D forest with blocky trees, glowing pixel crystals, magical voxel lighting, clean isometric style",
+      "flow_prompt_video": "Gentle voxel particles floating around blocky trees in a magical voxel landscape, 9:16 vertical motion"
+    },
+    {
+      "id": 4,
+      "name": "Cena 4 • Inteligência Artificial",
+      "duration": 6.71,
+      "environment": "espaco",
+      "text_overlay": "INTELIGÊNCIA ARTIFICIAL",
+      "narration": "Com inteligência artificial integrada, a criação de lógica e interfaces fica rápida e intuitiva.",
+      "dialogue": [
+        {
+          "speaker": "narrador",
+          "audioKey": "app30_c4_narrador",
+          "audioFile": "outputs/narracoes/app30_c4_narrador.mp3",
+          "text": "Com inteligência artificial integrada, a criação de lógica e interfaces fica rápida e intuitiva.",
+          "start": 0,
+          "end": 6.36,
+          "rate": 1,
+          "bassGain": 0,
+          "midGain": 0,
+          "trebleGain": 0
+        }
+      ],
+      "subtitleCues": [
+        {
+          "start": 0,
+          "end": 6.71,
+          "text": "IA integrada para criar lógica e interfaces rapidamente."
+        }
+      ],
+      "audio_file": "outputs/narracoes/app30_c4_narrador.mp3",
+      "sfx": "pop_warm",
+      "flow_prompt_image": "Vertical 9:16 futuristic voxel AI core glowing with neon energy cubes and neural network connections, crisp voxel render",
+      "flow_prompt_video": "Pulsing neon voxel energy flowing through neural connections in zero gravity, 9:16 vertical motion"
+    },
+    {
+      "id": 5,
+      "name": "Cena 5 • Chamada para Ação",
+      "duration": 6.28,
+      "environment": "cidade",
+      "text_overlay": "BAIXE O A3STUDIO",
+      "narration": "Baixe o A3STUDIO e comece a desenvolver seu próximo grande aplicativo hoje mesmo!",
+      "dialogue": [
+        {
+          "speaker": "narrador",
+          "audioKey": "app30_c5_narrador",
+          "audioFile": "outputs/narracoes/app30_c5_narrador.mp3",
+          "text": "Baixe o A3STUDIO e comece a desenvolver seu próximo grande aplicativo hoje mesmo!",
+          "start": 0,
+          "end": 5.93,
+          "rate": 1,
+          "bassGain": 0,
+          "midGain": 0,
+          "trebleGain": 0
+        }
+      ],
+      "subtitleCues": [
+        {
+          "start": 0,
+          "end": 6.28,
+          "text": "Baixe o A3STUDIO e desenvolva seu app hoje mesmo!"
+        }
+      ],
+      "audio_file": "outputs/narracoes/app30_c5_narrador.mp3",
+      "sfx": "whoosh",
+      "flow_prompt_image": "Vertical 9:16 grand voxel city celebration with fireworks made of glowing voxel blocks, high tech aesthetic, cinematic render",
+      "flow_prompt_video": "Vibrant voxel fireworks exploding in the blocky night sky above the futuristic city, 9:16 vertical animation",
+      "isFinalClip": true
+    }
+  ]
+}

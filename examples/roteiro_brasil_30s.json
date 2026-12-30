@@ -1,0 +1,265 @@
+{
+  "title": "Brasil em 30 Segundos",
+  "slug": "brasil_30s",
+  "theme": "Teste Rápido • Cultura, Natureza & Povo Brasileiro",
+  "format": "9:16",
+  "target_duration": 20.25,
+  "hook_rule": "zero_silence_start_and_cut_flash",
+  "style": "stylized_2d_animated_brazil",
+  "voice_provider": "tiktok_tts",
+  "characters": {
+    "narrador": {
+      "name": "Narrador",
+      "voice_role": "narrator",
+      "rate": 1,
+      "tiktok_voice": "br_005"
+    },
+    "lucas": {
+      "name": "Lucas",
+      "voice_role": "male_young",
+      "rate": 1,
+      "tiktok_voice": "br_003"
+    },
+    "ana": {
+      "name": "Ana",
+      "voice_role": "female_young",
+      "rate": 1,
+      "tiktok_voice": "br_001"
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "name": "Abertura • Hook Brasil",
+      "duration": 2.94,
+      "environment": "brasil_bandeira",
+      "text_overlay": "BRASIL EM 30 SEGUNDOS",
+      "narration": "Em trinta segundos, você entende o Brasil!",
+      "dialogue": [
+        {
+          "speaker": "narrador",
+          "audioKey": "brasil_c1_narrador",
+          "audioFile": "outputs/narracoes/brasil_c1_narrador.mp3",
+          "text": "Em trinta segundos, você entende o Brasil!",
+          "start": 0,
+          "end": 2.59,
+          "rate": 1,
+          "bassGain": 0,
+          "midGain": 0,
+          "trebleGain": 0
+        }
+      ],
+      "subtitleCues": [
+        {
+          "start": 0,
+          "end": 2.94,
+          "text": "Em 30 segundos, você entende o Brasil!"
+        }
+      ],
+      "audio_file": "outputs/narracoes/brasil_c1_narrador.mp3",
+      "sfx": "whoosh_rise",
+      "flow_prompt_image": "Vibrant vertical 9:16 stylized 3D illustration of a glowing Brazilian flag waving gently above golden clouds and sunlit tropical horizon, cinematic warm lighting, clean composition",
+      "flow_prompt_video": "Slow cinematic zoom in toward the waving Brazilian flag as golden sparkles drift across the bright sky, smooth motion, 9:16 vertical"
+    },
+    {
+      "id": 2,
+      "name": "Café & Pão de Queijo",
+      "duration": 4.78,
+      "environment": "brasil_cafe",
+      "text_overlay": "CAFÉ + PÃO DE QUEIJO",
+      "narration": "Lucas: Uai, já acordou pensando em quê? Ana: Num cafezinho com pão de queijo!",
+      "dialogue": [
+        {
+          "speaker": "lucas",
+          "audioKey": "brasil_c2_lucas",
+          "audioFile": "outputs/narracoes/brasil_c2_lucas.mp3",
+          "text": "Uai, já acordou pensando em quê?",
+          "start": 0,
+          "end": 2.16,
+          "rate": 1,
+          "bassGain": 0,
+          "midGain": 0,
+          "trebleGain": 0
+        },
+        {
+          "speaker": "ana",
+          "audioKey": "brasil_c2_ana",
+          "audioFile": "outputs/narracoes/brasil_c2_ana.mp3",
+          "text": "Num cafezinho com pão de queijo!",
+          "start": 2.32,
+          "end": 4.43,
+          "rate": 1,
+          "bassGain": 0,
+          "midGain": 0,
+          "trebleGain": 0
+        }
+      ],
+      "subtitleCues": [
+        {
+          "start": 0,
+          "end": 2.24,
+          "text": "Lucas: Uai, já acordou pensando em quê?"
+        },
+        {
+          "start": 2.24,
+          "end": 4.78,
+          "text": "Ana: Num cafezinho com pão de queijo!"
+        }
+      ],
+      "audio_file": "outputs/narracoes/brasil_c2_lucas.mp3",
+      "sfx": "pop_warm",
+      "flow_prompt_image": "Vertical 9:16 warm morning scene on a cozy Brazilian porch, two friendly young cartoon characters chatting beside a steaming cup of espresso coffee and golden pão de queijo cheese bread, sunlit golden hour",
+      "flow_prompt_video": "Gentle steam rises from the coffee cup while the two friendly characters smile and gesture happily in conversation, warm morning light, 9:16 vertical"
+    },
+    {
+      "id": 3,
+      "name": "Amazônia, Mar & Futebol",
+      "duration": 4.56,
+      "environment": "brasil_praia_amazonia",
+      "text_overlay": "NATUREZA & FUTEBOL",
+      "narration": "Ana: Olha essa Amazônia e esse mar! Lucas: E a bola já rolando na praia!",
+      "dialogue": [
+        {
+          "speaker": "ana",
+          "audioKey": "brasil_c3_ana",
+          "audioFile": "outputs/narracoes/brasil_c3_ana.mp3",
+          "text": "Olha essa Amazônia e esse mar!",
+          "start": 0,
+          "end": 2.11,
+          "rate": 1,
+          "bassGain": 0,
+          "midGain": 0,
+          "trebleGain": 0
+        },
+        {
+          "speaker": "lucas",
+          "audioKey": "brasil_c3_lucas",
+          "audioFile": "outputs/narracoes/brasil_c3_lucas.mp3",
+          "text": "E a bola já rolando na praia!",
+          "start": 2.27,
+          "end": 4.21,
+          "rate": 1,
+          "bassGain": 0,
+          "midGain": 0,
+          "trebleGain": 0
+        }
+      ],
+      "subtitleCues": [
+        {
+          "start": 0,
+          "end": 2.19,
+          "text": "Ana: Olha essa Amazônia e esse mar!"
+        },
+        {
+          "start": 2.19,
+          "end": 4.56,
+          "text": "Lucas: E a bola já rolando na praia!"
+        }
+      ],
+      "audio_file": "outputs/narracoes/brasil_c3_ana.mp3",
+      "sfx": "wave_kick",
+      "flow_prompt_image": "Vertical 9:16 vivid stylized 3D diorama merging lush green Amazon rainforest canopy and sunny Brazilian beach waves, a classic soccer ball resting on golden sand, palm tree, bright blue sky",
+      "flow_prompt_video": "Ocean waves roll softly while palm leaves sway and the soccer ball bounces playfully along the sunlit Brazilian shoreline, smooth camera pan, 9:16 vertical"
+    },
+    {
+      "id": 4,
+      "name": "Cor, Música & Povo",
+      "duration": 4.39,
+      "environment": "brasil_festa",
+      "text_overlay": "A FORÇA DO NOSSO POVO",
+      "narration": "No meio de tanta cor e música... Ana: O segredo aqui é o nosso povo!",
+      "dialogue": [
+        {
+          "speaker": "narrador",
+          "audioKey": "brasil_c4_narrador",
+          "audioFile": "outputs/narracoes/brasil_c4_narrador.mp3",
+          "text": "No meio de tanta cor e música...",
+          "start": 0,
+          "end": 1.82,
+          "rate": 1,
+          "bassGain": 0,
+          "midGain": 0,
+          "trebleGain": 0
+        },
+        {
+          "speaker": "ana",
+          "audioKey": "brasil_c4_ana",
+          "audioFile": "outputs/narracoes/brasil_c4_ana.mp3",
+          "text": "O segredo aqui é o nosso povo!",
+          "start": 1.98,
+          "end": 4.04,
+          "rate": 1,
+          "bassGain": 0,
+          "midGain": 0,
+          "trebleGain": 0
+        }
+      ],
+      "subtitleCues": [
+        {
+          "start": 0,
+          "end": 1.9,
+          "text": "No meio de tanta cor e música..."
+        },
+        {
+          "start": 1.9,
+          "end": 4.39,
+          "text": "Ana: O segredo aqui é o nosso povo!"
+        }
+      ],
+      "audio_file": "outputs/narracoes/brasil_c4_narrador.mp3",
+      "sfx": "confetti_chime",
+      "flow_prompt_image": "Vertical 9:16 joyful Brazilian street celebration filled with green yellow and blue confetti, floating musical notes, colorful lights, two smiling characters celebrating together under a sunset sky",
+      "flow_prompt_video": "Confetti bursts gently in slow motion as colorful lights glow and the two characters wave happily to the rhythm, festive energy, 9:16 vertical"
+    },
+    {
+      "id": 5,
+      "name": "Fechamento & CTA",
+      "duration": 3.58,
+      "environment": "brasil_cta",
+      "text_overlay": "COMENTA O SEU ESTADO!",
+      "narration": "Lucas: Teste aprovado? Comenta o seu estado e segue!",
+      "dialogue": [
+        {
+          "speaker": "lucas",
+          "audioKey": "brasil_c5_lucas",
+          "audioFile": "outputs/narracoes/brasil_c5_lucas.mp3",
+          "text": "Teste aprovado?",
+          "start": 0,
+          "end": 1.32,
+          "rate": 1,
+          "bassGain": 0,
+          "midGain": 0,
+          "trebleGain": 0
+        },
+        {
+          "speaker": "narrador",
+          "audioKey": "brasil_c5_narrador",
+          "audioFile": "outputs/narracoes/brasil_c5_narrador.mp3",
+          "text": "Comenta o seu estado e segue!",
+          "start": 1.48,
+          "end": 3.23,
+          "rate": 1,
+          "bassGain": 0,
+          "midGain": 0,
+          "trebleGain": 0
+        }
+      ],
+      "subtitleCues": [
+        {
+          "start": 0,
+          "end": 1.4,
+          "text": "Lucas: Teste aprovado?"
+        },
+        {
+          "start": 1.4,
+          "end": 3.58,
+          "text": "Comenta o seu estado e segue!"
+        }
+      ],
+      "audio_file": "outputs/narracoes/brasil_c5_narrador.mp3",
+      "sfx": "snap_chime",
+      "flow_prompt_image": "Vertical 9:16 clean closing graphic inspired by Brazil colors green yellow blue, stylized waving ribbon banner, subtle glowing check badge, modern creator short outro background",
+      "flow_prompt_video": "Smooth pulse glow on a clean Brazil-colored closing badge with floating golden particles drifting upward, vertical 9:16 outro"
+    }
+  ]
+}

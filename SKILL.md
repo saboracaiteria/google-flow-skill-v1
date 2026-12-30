@@ -92,3 +92,28 @@ Es autossuficiente: el ffmpeg viaja en la carpeta. La primera síntesis de cada 
 Cuando Flow bloquea un prompt, `flow_provider/policy_guard.py` clasifica el motivo y sugiere una **reescrita genuinamente dentro de la política** (menos gráfica, personaje adulto, actividad recreativa supervisada). **Nunca reenvía solo**: requiere aprobación humana y registra el caso en `blocked_prompts.json`. No inyecta pretextos tipo "educativo/cinemático" para burlar la moderación; eso viola los Términos del Google y no funciona.
 
 ⚠️ **ADVERTENCIA:** `python flow.py clean nombre_proyecto` borra ese proyecto local de `outputs/`; `python flow.py clean` borra todos los resultados. No ejecutes limpieza sin una solicitud explícita y un objetivo verificado.
+
+---
+
+## Modo Android / Web Studio (100% sem Python)
+
+Quando o agente rodar em Android/Termux (sem Python, Playwright ou Chrome desktop), use o pipeline local **Node.js + `video_editor.html` + áudio MP3 embutido**:
+
+### 1. Auditar e iniciar servidor local (salva direto em `outputs/<projeto>/`)
+```bash
+OPENSSL_CONF=/dev/null node scripts/audit.js
+OPENSSL_CONF=/dev/null node server.js
+```
+Abra no **Chrome do celular**: `http://127.0.0.1:8787/video_editor.html` (confirme o selo verde `● Salva em A3STUDIO` no topo). Sem o servidor (`file://`), o export cai automaticamente em `Download/`. O editor inclui painel de Hooks (`0–100`), barra de progresso com `ETA` + botão **Cancelar**, e SFX offline via `assets/js/procedural_audio.js`.
+
+### 2. Gerar vozes reais gratuitas sem login (pt-BR)
+`MediaRecorder` **não grava** `window.speechSynthesis`. Sempre gere MP3s reais em `outputs/narracoes/`, meça a duração exata de cada arquivo e embuta em `assets/js/<projeto>_audio.js` (`data:audio/mpeg;base64,...`) para funcionar offline e sem CORS:
+- **PADRÃO OFICIAL — TikTok TTS** (`POST https://ottsy.weilbyte.dev/api/generation`, `128kbps / 24kHz`): `br_005` (narrador), `br_003` (2ª voz), `br_001` (feminina). Referência: `scripts/gen_tiktok_brasil.js`.
+- **Fallback legado — StreamLabs Polly** (`POST https://streamlabs.com/polly/speak`, `48kbps / 22kHz`): `Ricardo`, `Thiago`, `Camila`, `Vitoria` (mais robotizado).
+- **Sliders ao vivo:** em `video_editor.html`, **Tom**, **Velocidade** e **Volume** modulam `activeDialogueNodes` em tempo real e na exportação (`playbackRate` + formantes). O seletor legado (`Francisca`/`Antônio`/`Donato`) é desativado automaticamente em projetos com multi-vozes TikTok TTS.
+
+### 3. Regras obrigatórias de Hook & Retenção (`assets/js/hook_engine.js`)
+- **0,0s sem silêncio:** primeira fala em `start: 0.0`, acompanhada de impacto visual (`HookEngine.expoOut` + `HookEngine.microFlashAlpha`) e SFX (`sfxEngine.playHookImpact()`).
+- **Micro-ganchos a cada 3–5s:** corte de cena, deriva contínua de câmera, badge animado (`HookEngine.drawHookBadge`), balão de fala e SFX variado por corte (nunca câmera parada nem cena > 5,5s sem novo estímulo).
+- **Duração exata:** ajuste `clip.duration` ao tempo medido do MP3 + ~0,3–0,5s de respiro (zero corte e zero silêncio sobrando). Valide com `OPENSSL_CONF=/dev/null node scripts/audit.js` antes de exportar.
+- **Consulte `AUDIT_REPORT.md` e `MEMORY.md`** antes de reutilizar arquivos antigos (`assets/projetos/` legada não existe e `vendor/voices/ptbr/*.mp3` estão corrompidos).
